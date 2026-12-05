@@ -1,0 +1,68 @@
+lookback_days: 10
+daily_history_days: 90
+intraday_history_days: 14
+
+apify_actors:
+  cheerio: "apify/cheerio-scraper"
+  playwright: "apify/playwright-scraper"
+
+exchanges:
+  HKEX:
+    name: "Hong Kong Stock Exchange (Hang Seng)"
+    currency: "HKD"
+    timezone: "Asia/Hong_Kong"
+    market_close_utc_hour: 8      # 16:00 HKT = 08:00 UTC
+    telegram_channels:
+      - "hkstocks"
+      - "hsi_news"
+    assets:
+      - ticker: "0700.HK"
+        code: "00700"
+        name: "Tencent Holdings"
+        keywords: ["0700", "700", "Tencent", "騰訊", "企鵝"]
+      - ticker: "9988.HK"
+        code: "09988"
+        name: "Alibaba Group"
+        keywords: ["9988", "Alibaba", "BABA", "阿里", "阿里巴巴"]
+      - ticker: "3690.HK"
+        code: "03690"
+        name: "Meituan"
+        keywords: ["3690", "Meituan", "美團"]
+      - ticker: "1810.HK"
+        code: "01810"
+        name: "Xiaomi Corp"
+        keywords: ["1810", "Xiaomi", "小米"]
+      - ticker: "1211.HK"
+        code: "01211"
+        name: "BYD Company"
+        keywords: ["1211", "BYD", "比亞迪"]
+
+  KRX:
+    name: "Korea Exchange (KOSPI)"
+    currency: "KRW"
+    timezone: "Asia/Seoul"
+    market_close_utc_hour: 6      # 15:30 KST = 06:30 UTC
+    telegram_channels:
+      - "kospi_news"
+      - "krx_market"
+    assets:
+      - ticker: "005930.KS"
+        code: "005930"
+        name: "Samsung Electronics"
+        keywords: ["005930", "Samsung", "삼성전자", "삼전"]
+      - ticker: "000660.KS"
+        code: "000660"
+        name: "SK Hynix"
+        keywords: ["000660", "SK Hynix", "하이닉스", "SK하이닉스"]
+      - ticker: "035420.KS"
+        code: "035420"
+        name: "NAVER Corp"
+        keywords: ["035420", "NAVER", "네이버"]
+      - ticker: "035720.KS"
+        code: "035720"
+        name: "Kakao Corp"
+        keywords: ["035720", "Kakao", "카카오"]
+      - ticker: "005380.KS"
+        code: "005380"
+        name: "Hyundai Motor"
+        keywords: ["005380", "Hyundai", "현대차", "현대자동차"]
