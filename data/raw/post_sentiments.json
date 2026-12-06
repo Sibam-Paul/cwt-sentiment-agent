@@ -1,0 +1,4462 @@
+{
+  "61bf674925ba9b": {
+    "post_id": "61bf674925ba9b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b42957cdaeaa95": {
+    "post_id": "b42957cdaeaa95",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d8a6a972ac7af4": {
+    "post_id": "d8a6a972ac7af4",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.2,
+    "direction": "bullish",
+    "conviction": 0.3,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "891d3cc48c9302": {
+    "post_id": "891d3cc48c9302",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "exited",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3464906deb9dae": {
+    "post_id": "3464906deb9dae",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "58c804faf881d3": {
+    "post_id": "58c804faf881d3",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e8e68408313c6e": {
+    "post_id": "e8e68408313c6e",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "51e4a6f6d9b7c6": {
+    "post_id": "51e4a6f6d9b7c6",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.1,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5f19a28087c6b5": {
+    "post_id": "5f19a28087c6b5",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d50ff5c618da71": {
+    "post_id": "d50ff5c618da71",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8e019849e4a80f": {
+    "post_id": "8e019849e4a80f",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "33334750cf66a9": {
+    "post_id": "33334750cf66a9",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "95686b85d373e0": {
+    "post_id": "95686b85d373e0",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a2ecf5f0ac43c4": {
+    "post_id": "a2ecf5f0ac43c4",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.1,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5ffcfd4af9c426": {
+    "post_id": "5ffcfd4af9c426",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.7,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "923c389b0875c1": {
+    "post_id": "923c389b0875c1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9f0720435f626a": {
+    "post_id": "9f0720435f626a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "57bccd6d318b08": {
+    "post_id": "57bccd6d318b08",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b5f54819737c72": {
+    "post_id": "b5f54819737c72",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "510a67dcff2433": {
+    "post_id": "510a67dcff2433",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "92f1298e8732be": {
+    "post_id": "92f1298e8732be",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ff4b7d96e382e6": {
+    "post_id": "ff4b7d96e382e6",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "371df8f0768c23": {
+    "post_id": "371df8f0768c23",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "92b410240fdc36": {
+    "post_id": "92b410240fdc36",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "008db83ee4bfad": {
+    "post_id": "008db83ee4bfad",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7408f663cd6656": {
+    "post_id": "7408f663cd6656",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9c4f20201866d7": {
+    "post_id": "9c4f20201866d7",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a7113291777cee": {
+    "post_id": "a7113291777cee",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "80701911614800": {
+    "post_id": "80701911614800",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "da7d97cea0b6b1": {
+    "post_id": "da7d97cea0b6b1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2062b5d41baaed": {
+    "post_id": "2062b5d41baaed",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6ac8894d3ec1c1": {
+    "post_id": "6ac8894d3ec1c1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "da13b822b158af": {
+    "post_id": "da13b822b158af",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6172304f003fa3": {
+    "post_id": "6172304f003fa3",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.1,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0ce9ce91ad78f1": {
+    "post_id": "0ce9ce91ad78f1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.3,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4c2e02d059648f": {
+    "post_id": "4c2e02d059648f",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "de043e633f18b9": {
+    "post_id": "de043e633f18b9",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "1bf754ee32e7c7": {
+    "post_id": "1bf754ee32e7c7",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "496d67769a8c90": {
+    "post_id": "496d67769a8c90",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.1,
+    "direction": "neutral",
+    "conviction": 0.3,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e2dce956b11ab5": {
+    "post_id": "e2dce956b11ab5",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c3685bd3a9cce4": {
+    "post_id": "c3685bd3a9cce4",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f87eefb9d460b9": {
+    "post_id": "f87eefb9d460b9",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "285c7e2f3f800f": {
+    "post_id": "285c7e2f3f800f",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a05fd095096fb6": {
+    "post_id": "a05fd095096fb6",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bcde2d5fff20eb": {
+    "post_id": "bcde2d5fff20eb",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.6,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "455c51d2bad265": {
+    "post_id": "455c51d2bad265",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bef78b92e1773d": {
+    "post_id": "bef78b92e1773d",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "exited",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7096ec9097edf8": {
+    "post_id": "7096ec9097edf8",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5b590281dc70bd": {
+    "post_id": "5b590281dc70bd",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2d56650a65ff00": {
+    "post_id": "2d56650a65ff00",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.95,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7df10c6f069f6b": {
+    "post_id": "7df10c6f069f6b",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "325ad24d6a854f": {
+    "post_id": "325ad24d6a854f",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "053c11bb6efee0": {
+    "post_id": "053c11bb6efee0",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d8dd6df7dc0af6": {
+    "post_id": "d8dd6df7dc0af6",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2885a6d52cb7c6": {
+    "post_id": "2885a6d52cb7c6",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e2405125e671ad": {
+    "post_id": "e2405125e671ad",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.3,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cf1790429d7b60": {
+    "post_id": "cf1790429d7b60",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6b57b224e82488": {
+    "post_id": "6b57b224e82488",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "72baba0ea97755": {
+    "post_id": "72baba0ea97755",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cbe1caca39c139": {
+    "post_id": "cbe1caca39c139",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "65fa3302fdcfec": {
+    "post_id": "65fa3302fdcfec",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a93b3be8393016": {
+    "post_id": "a93b3be8393016",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "da822f9f98abad": {
+    "post_id": "da822f9f98abad",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e8f34d141d7061": {
+    "post_id": "e8f34d141d7061",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e0afeccd4ae615": {
+    "post_id": "e0afeccd4ae615",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e119efc9ccf7ea": {
+    "post_id": "e119efc9ccf7ea",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f30e4bc185fc34": {
+    "post_id": "f30e4bc185fc34",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0977172c5f14cf": {
+    "post_id": "0977172c5f14cf",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8b95bf9730a9e4": {
+    "post_id": "8b95bf9730a9e4",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "61d662cc79ed46": {
+    "post_id": "61d662cc79ed46",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "89545147bed3b3": {
+    "post_id": "89545147bed3b3",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f6eb36b6fad608": {
+    "post_id": "f6eb36b6fad608",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d4a07bacdbec4c": {
+    "post_id": "d4a07bacdbec4c",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3983dc12c940ea": {
+    "post_id": "3983dc12c940ea",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a84ba3b84daa80": {
+    "post_id": "a84ba3b84daa80",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      1000000.0
+    ]
+  },
+  "77343cebd3af6c": {
+    "post_id": "77343cebd3af6c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "667f28b802b935": {
+    "post_id": "667f28b802b935",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6f37b512389da5": {
+    "post_id": "6f37b512389da5",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.1,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3eba85366f4805": {
+    "post_id": "3eba85366f4805",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "43831cf7e224dd": {
+    "post_id": "43831cf7e224dd",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "86b3bd82cb5c6a": {
+    "post_id": "86b3bd82cb5c6a",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "29c5bcc4ebfad7": {
+    "post_id": "29c5bcc4ebfad7",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d37bdde25abf9b": {
+    "post_id": "d37bdde25abf9b",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6a737fa36bf904": {
+    "post_id": "6a737fa36bf904",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.6,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "34a5b0daf825fa": {
+    "post_id": "34a5b0daf825fa",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b726b3a8d18e31": {
+    "post_id": "b726b3a8d18e31",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0c883deeb2ce34": {
+    "post_id": "0c883deeb2ce34",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7cd6571f965ad3": {
+    "post_id": "7cd6571f965ad3",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7272db4791229d": {
+    "post_id": "7272db4791229d",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "exited",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e7280a3cb38dd5": {
+    "post_id": "e7280a3cb38dd5",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "17ffd4e97583ad": {
+    "post_id": "17ffd4e97583ad",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5f79d8e6e7eb85": {
+    "post_id": "5f79d8e6e7eb85",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9e3c1746a1bd19": {
+    "post_id": "9e3c1746a1bd19",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "df89aba6b2d151": {
+    "post_id": "df89aba6b2d151",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2606c3eb370e02": {
+    "post_id": "2606c3eb370e02",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bfac6e3b52e4aa": {
+    "post_id": "bfac6e3b52e4aa",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d24f1591c8780e": {
+    "post_id": "d24f1591c8780e",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "215588cbb1d737": {
+    "post_id": "215588cbb1d737",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.95,
+    "direction": "bullish",
+    "conviction": 0.95,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bd078fe89d1de5": {
+    "post_id": "bd078fe89d1de5",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b7a5c73b5be1c5": {
+    "post_id": "b7a5c73b5be1c5",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.95,
+    "direction": "bullish",
+    "conviction": 0.95,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "630340c99e77ce": {
+    "post_id": "630340c99e77ce",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f770f3500e411a": {
+    "post_id": "f770f3500e411a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d822df76bb7a4a": {
+    "post_id": "d822df76bb7a4a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e17ed598a93cef": {
+    "post_id": "e17ed598a93cef",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ce60fcc6fb7444": {
+    "post_id": "ce60fcc6fb7444",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      50000000000000.0
+    ]
+  },
+  "2647ef472e26cd": {
+    "post_id": "2647ef472e26cd",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4b390143d325a9": {
+    "post_id": "4b390143d325a9",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.7,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8a7407a29fb54a": {
+    "post_id": "8a7407a29fb54a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "41925e06b50213": {
+    "post_id": "41925e06b50213",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "da1fb9d29201eb": {
+    "post_id": "da1fb9d29201eb",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8da32d91d78d2a": {
+    "post_id": "8da32d91d78d2a",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ad8813d1619f63": {
+    "post_id": "ad8813d1619f63",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ec7363c49b6b0b": {
+    "post_id": "ec7363c49b6b0b",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.7,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9bd91a32110765": {
+    "post_id": "9bd91a32110765",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      300000000000000.0
+    ]
+  },
+  "92c1890df13892": {
+    "post_id": "92c1890df13892",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.9,
+    "direction": "bullish",
+    "conviction": 0.9,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6e3a391df1a52f": {
+    "post_id": "6e3a391df1a52f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "1f7c8b1395f256": {
+    "post_id": "1f7c8b1395f256",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "878dc8a78c90f4": {
+    "post_id": "878dc8a78c90f4",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ad5eb5b8a02b0f": {
+    "post_id": "ad5eb5b8a02b0f",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      1.0
+    ]
+  },
+  "b97646c1c361eb": {
+    "post_id": "b97646c1c361eb",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      13000.0
+    ]
+  },
+  "8f45573086f9d3": {
+    "post_id": "8f45573086f9d3",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e0ebb64f98a799": {
+    "post_id": "e0ebb64f98a799",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4a0a3c30e4a9df": {
+    "post_id": "4a0a3c30e4a9df",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3e319790fb23a5": {
+    "post_id": "3e319790fb23a5",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8c6502a6930b55": {
+    "post_id": "8c6502a6930b55",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d8c7b20c437b5b": {
+    "post_id": "d8c7b20c437b5b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "656e54e02695c2": {
+    "post_id": "656e54e02695c2",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "91e8a2363fde12": {
+    "post_id": "91e8a2363fde12",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "56b12d136ad033": {
+    "post_id": "56b12d136ad033",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a5c51125050526": {
+    "post_id": "a5c51125050526",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6ae2de13b39e0f": {
+    "post_id": "6ae2de13b39e0f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5d508db41183e4": {
+    "post_id": "5d508db41183e4",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c34aa1320c74fb": {
+    "post_id": "c34aa1320c74fb",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "dd3dfb3227889d": {
+    "post_id": "dd3dfb3227889d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "84e32a0eb392e5": {
+    "post_id": "84e32a0eb392e5",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0137425141db4a": {
+    "post_id": "0137425141db4a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6968539729051b": {
+    "post_id": "6968539729051b",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5d96250d7f0533": {
+    "post_id": "5d96250d7f0533",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "413454eb55d539": {
+    "post_id": "413454eb55d539",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e03a07ace972fb": {
+    "post_id": "e03a07ace972fb",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b8faf941f7d992": {
+    "post_id": "b8faf941f7d992",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c586ab91091a87": {
+    "post_id": "c586ab91091a87",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "61661835d60b37": {
+    "post_id": "61661835d60b37",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "accc958231d0c7": {
+    "post_id": "accc958231d0c7",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4ddb7d38ffcfe6": {
+    "post_id": "4ddb7d38ffcfe6",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a634ebc6073251": {
+    "post_id": "a634ebc6073251",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "214f98e3c0f928": {
+    "post_id": "214f98e3c0f928",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "373a50479f51be": {
+    "post_id": "373a50479f51be",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.1,
+    "direction": "neutral",
+    "conviction": 0.3,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "306cebf701f7da": {
+    "post_id": "306cebf701f7da",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e5d1802a34f72d": {
+    "post_id": "e5d1802a34f72d",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "919e4ac399ca72": {
+    "post_id": "919e4ac399ca72",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4a42f1830cd6c7": {
+    "post_id": "4a42f1830cd6c7",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ec8421fa31010d": {
+    "post_id": "ec8421fa31010d",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4e924f84bb7b3a": {
+    "post_id": "4e924f84bb7b3a",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c140b72607d3ba": {
+    "post_id": "c140b72607d3ba",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "74f4b85d33a146": {
+    "post_id": "74f4b85d33a146",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "704fe8bcce5b4c": {
+    "post_id": "704fe8bcce5b4c",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "eec3e687ceca8b": {
+    "post_id": "eec3e687ceca8b",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "07ef99e46bfd52": {
+    "post_id": "07ef99e46bfd52",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c26e5e30c366cb": {
+    "post_id": "c26e5e30c366cb",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      430.0
+    ]
+  },
+  "182ebf8c195709": {
+    "post_id": "182ebf8c195709",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.6,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "44aafdebf633c8": {
+    "post_id": "44aafdebf633c8",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      488.0
+    ]
+  },
+  "df84693ce57513": {
+    "post_id": "df84693ce57513",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "64a9e7e1ebb759": {
+    "post_id": "64a9e7e1ebb759",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b9b784a3bfbc27": {
+    "post_id": "b9b784a3bfbc27",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d10315818fceee": {
+    "post_id": "d10315818fceee",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f7485d81af0859": {
+    "post_id": "f7485d81af0859",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "370412348b3d42": {
+    "post_id": "370412348b3d42",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "825539c2d4cbfc": {
+    "post_id": "825539c2d4cbfc",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "639315154ffd78": {
+    "post_id": "639315154ffd78",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4634feb09ddc48": {
+    "post_id": "4634feb09ddc48",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "dacd1e0ba10db0": {
+    "post_id": "dacd1e0ba10db0",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6f12b419bf7f66": {
+    "post_id": "6f12b419bf7f66",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f47f53a2eee65a": {
+    "post_id": "f47f53a2eee65a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ad7b601a27f478": {
+    "post_id": "ad7b601a27f478",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "eb130e144708c1": {
+    "post_id": "eb130e144708c1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "fdfedb04ac0ba5": {
+    "post_id": "fdfedb04ac0ba5",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bf4ea2b66e0e70": {
+    "post_id": "bf4ea2b66e0e70",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4a1377b66bebf9": {
+    "post_id": "4a1377b66bebf9",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5c1e055e090a78": {
+    "post_id": "5c1e055e090a78",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.1,
+    "direction": "bearish",
+    "conviction": 0.3,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b317ddc04779f8": {
+    "post_id": "b317ddc04779f8",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c2c20e96b96bc2": {
+    "post_id": "c2c20e96b96bc2",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5576b81850b99a": {
+    "post_id": "5576b81850b99a",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "95012544780906": {
+    "post_id": "95012544780906",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "23ecdd5a780fab": {
+    "post_id": "23ecdd5a780fab",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "36ed5d67a8f378": {
+    "post_id": "36ed5d67a8f378",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "334995b919e975": {
+    "post_id": "334995b919e975",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "49e52bd1a4bfeb": {
+    "post_id": "49e52bd1a4bfeb",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      100.0
+    ]
+  },
+  "afa05d60dc88e9": {
+    "post_id": "afa05d60dc88e9",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      116.0
+    ]
+  },
+  "3f8383a0529796": {
+    "post_id": "3f8383a0529796",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      110.0
+    ]
+  },
+  "89ab45033d6303": {
+    "post_id": "89ab45033d6303",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      86.0
+    ]
+  },
+  "9fa889b1e362c4": {
+    "post_id": "9fa889b1e362c4",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      100.0
+    ]
+  },
+  "b5809a50971874": {
+    "post_id": "b5809a50971874",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      80.0
+    ]
+  },
+  "55e59cb9dc4c18": {
+    "post_id": "55e59cb9dc4c18",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      126.0
+    ]
+  },
+  "fa76c3e50a6355": {
+    "post_id": "fa76c3e50a6355",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      121.0
+    ]
+  },
+  "c3d5bc3fc6bd1d": {
+    "post_id": "c3d5bc3fc6bd1d",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bb395a4bba5fc0": {
+    "post_id": "bb395a4bba5fc0",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0e3760e3bd1c78": {
+    "post_id": "0e3760e3bd1c78",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "73d7bac2dfbaea": {
+    "post_id": "73d7bac2dfbaea",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      90.0
+    ]
+  },
+  "e2941a5c40c13e": {
+    "post_id": "e2941a5c40c13e",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "da3edf004f7196": {
+    "post_id": "da3edf004f7196",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.3,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "621ec40c2d4ec0": {
+    "post_id": "621ec40c2d4ec0",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "59986871936788": {
+    "post_id": "59986871936788",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bfd33c1a741293": {
+    "post_id": "bfd33c1a741293",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "337ce13924fb7d": {
+    "post_id": "337ce13924fb7d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "69b2c8f6e20669": {
+    "post_id": "69b2c8f6e20669",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d07359fddffd3d": {
+    "post_id": "d07359fddffd3d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "28e188a2b9b57b": {
+    "post_id": "28e188a2b9b57b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "24c92a695ba2a3": {
+    "post_id": "24c92a695ba2a3",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ad0d9bcd639ab8": {
+    "post_id": "ad0d9bcd639ab8",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c08c43a7508def": {
+    "post_id": "c08c43a7508def",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b940697e3cc419": {
+    "post_id": "b940697e3cc419",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d4f8bd4b304322": {
+    "post_id": "d4f8bd4b304322",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ccd869e7e376fe": {
+    "post_id": "ccd869e7e376fe",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7ab60ccff922ae": {
+    "post_id": "7ab60ccff922ae",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "74d4e92a68a78a": {
+    "post_id": "74d4e92a68a78a",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bd2f3c5f28d5d6": {
+    "post_id": "bd2f3c5f28d5d6",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.6,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e3a0640e541772": {
+    "post_id": "e3a0640e541772",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5bd5a755297816": {
+    "post_id": "5bd5a755297816",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "efe547bfd44bcd": {
+    "post_id": "efe547bfd44bcd",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "987de9c5d2ed70": {
+    "post_id": "987de9c5d2ed70",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "185eb095aff75f": {
+    "post_id": "185eb095aff75f",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e458ea6e2faed6": {
+    "post_id": "e458ea6e2faed6",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a992ca9982fdbe": {
+    "post_id": "a992ca9982fdbe",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "1ed82b9aa23ff4": {
+    "post_id": "1ed82b9aa23ff4",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c8036a15129574": {
+    "post_id": "c8036a15129574",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "96e82459e09c54": {
+    "post_id": "96e82459e09c54",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "08d2596c299e35": {
+    "post_id": "08d2596c299e35",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5f2661aa54dce0": {
+    "post_id": "5f2661aa54dce0",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.7,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8242a6eb899233": {
+    "post_id": "8242a6eb899233",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a4e363fa81615f": {
+    "post_id": "a4e363fa81615f",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "81f5ea25248385": {
+    "post_id": "81f5ea25248385",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8d93d77badc1fb": {
+    "post_id": "8d93d77badc1fb",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2d0a683996d9f1": {
+    "post_id": "2d0a683996d9f1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2954c4905640a4": {
+    "post_id": "2954c4905640a4",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "91b1b72b1b371f": {
+    "post_id": "91b1b72b1b371f",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.6,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cfe4a1551116b1": {
+    "post_id": "cfe4a1551116b1",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6357aeb7e840c1": {
+    "post_id": "6357aeb7e840c1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.5,
+    "direction": "bullish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "36174161f6515f": {
+    "post_id": "36174161f6515f",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.3,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ffbb663330ce69": {
+    "post_id": "ffbb663330ce69",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8a35a3309994e2": {
+    "post_id": "8a35a3309994e2",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ee04ba097e0015": {
+    "post_id": "ee04ba097e0015",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "67369c572ac861": {
+    "post_id": "67369c572ac861",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c7291a25d6cc7f": {
+    "post_id": "c7291a25d6cc7f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b1b7b9866d01ef": {
+    "post_id": "b1b7b9866d01ef",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "29c4e7995deae6": {
+    "post_id": "29c4e7995deae6",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b4609704fd6341": {
+    "post_id": "b4609704fd6341",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d213e4c4482b2e": {
+    "post_id": "d213e4c4482b2e",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "37805b4e99e6b7": {
+    "post_id": "37805b4e99e6b7",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "05d78749ee3bee": {
+    "post_id": "05d78749ee3bee",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "04a68199db765a": {
+    "post_id": "04a68199db765a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9c2f6683f61f1d": {
+    "post_id": "9c2f6683f61f1d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "082f1e0bac755c": {
+    "post_id": "082f1e0bac755c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "09edfb00f3dfa5": {
+    "post_id": "09edfb00f3dfa5",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bbe4837bf403e8": {
+    "post_id": "bbe4837bf403e8",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d4ea70fd9ac8c8": {
+    "post_id": "d4ea70fd9ac8c8",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3881d8de3c6967": {
+    "post_id": "3881d8de3c6967",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7090cec16e4fe4": {
+    "post_id": "7090cec16e4fe4",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "52e298ff009baa": {
+    "post_id": "52e298ff009baa",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cf55234814c84d": {
+    "post_id": "cf55234814c84d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "823c082d0f6529": {
+    "post_id": "823c082d0f6529",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9214f1abaef29f": {
+    "post_id": "9214f1abaef29f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ec53aa80f6cb62": {
+    "post_id": "ec53aa80f6cb62",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c516e21c086301": {
+    "post_id": "c516e21c086301",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9818f35643b31e": {
+    "post_id": "9818f35643b31e",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c1a0784946f626": {
+    "post_id": "c1a0784946f626",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "250b5ee327e262": {
+    "post_id": "250b5ee327e262",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "1b5b0cdefcd747": {
+    "post_id": "1b5b0cdefcd747",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "55c3ac5df52015": {
+    "post_id": "55c3ac5df52015",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e026afbf81450c": {
+    "post_id": "e026afbf81450c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "28815fb487f55d": {
+    "post_id": "28815fb487f55d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3a58f1450eca09": {
+    "post_id": "3a58f1450eca09",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "80243c6c058882": {
+    "post_id": "80243c6c058882",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "68a125758f1ead": {
+    "post_id": "68a125758f1ead",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.8,
+    "direction": "bullish",
+    "conviction": 0.85,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      170.0,
+      95.0
+    ]
+  },
+  "bc29aeb7ed7d9f": {
+    "post_id": "bc29aeb7ed7d9f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5e9a4bffbd41a1": {
+    "post_id": "5e9a4bffbd41a1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7800f757ad2dfb": {
+    "post_id": "7800f757ad2dfb",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "dde15c32b992c8": {
+    "post_id": "dde15c32b992c8",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0b34bdb1d1a6f1": {
+    "post_id": "0b34bdb1d1a6f1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "937cdc07f6f77a": {
+    "post_id": "937cdc07f6f77a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "26a24956e42a87": {
+    "post_id": "26a24956e42a87",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "53bc5203158758": {
+    "post_id": "53bc5203158758",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f8d85181b4597c": {
+    "post_id": "f8d85181b4597c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "786f14b3e545d5": {
+    "post_id": "786f14b3e545d5",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7909cc27ba8f45": {
+    "post_id": "7909cc27ba8f45",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "18fe3a3797664e": {
+    "post_id": "18fe3a3797664e",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7b149f636e81b4": {
+    "post_id": "7b149f636e81b4",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c1e7efd7f21288": {
+    "post_id": "c1e7efd7f21288",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "438b07b6ce1707": {
+    "post_id": "438b07b6ce1707",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "381b78b112aebe": {
+    "post_id": "381b78b112aebe",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c747406dd5b572": {
+    "post_id": "c747406dd5b572",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "94cc2415e50800": {
+    "post_id": "94cc2415e50800",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0662275b1818e8": {
+    "post_id": "0662275b1818e8",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0bf2900a8f4174": {
+    "post_id": "0bf2900a8f4174",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4ad1b799bf78c1": {
+    "post_id": "4ad1b799bf78c1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "72e487ad4b93be": {
+    "post_id": "72e487ad4b93be",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6037db9bf12197": {
+    "post_id": "6037db9bf12197",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "1f41a10202c993": {
+    "post_id": "1f41a10202c993",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cafcac8b6032d8": {
+    "post_id": "cafcac8b6032d8",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "660bce9c0e48b7": {
+    "post_id": "660bce9c0e48b7",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4225339dea1876": {
+    "post_id": "4225339dea1876",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5929a1d4214fed": {
+    "post_id": "5929a1d4214fed",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d503810894958f": {
+    "post_id": "d503810894958f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2aab1928d0fb38": {
+    "post_id": "2aab1928d0fb38",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "44bebceeb4beb6": {
+    "post_id": "44bebceeb4beb6",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "38fe88d4bb84de": {
+    "post_id": "38fe88d4bb84de",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0e8e83de043dc5": {
+    "post_id": "0e8e83de043dc5",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.1,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "90afbc1f6ffb01": {
+    "post_id": "90afbc1f6ffb01",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.8,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      400.0,
+      550.0,
+      334.0
+    ]
+  },
+  "cd09ffb0d6352c": {
+    "post_id": "cd09ffb0d6352c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ae13898a723d9b": {
+    "post_id": "ae13898a723d9b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "555eab9a90b93c": {
+    "post_id": "555eab9a90b93c",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.2,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "short",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      360.0
+    ]
+  },
+  "7820c607ceb4ab": {
+    "post_id": "7820c607ceb4ab",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0e0e47eb720ac3": {
+    "post_id": "0e0e47eb720ac3",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "805f97951aa9a1": {
+    "post_id": "805f97951aa9a1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8a9fc03d1529a3": {
+    "post_id": "8a9fc03d1529a3",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "41a907286c5a6f": {
+    "post_id": "41a907286c5a6f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "39b57c977de3c1": {
+    "post_id": "39b57c977de3c1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "325e445cc92439": {
+    "post_id": "325e445cc92439",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "903ffb740562b5": {
+    "post_id": "903ffb740562b5",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e4ca10f1cc36ee": {
+    "post_id": "e4ca10f1cc36ee",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c6d6570e25ece9": {
+    "post_id": "c6d6570e25ece9",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c7f878196822d3": {
+    "post_id": "c7f878196822d3",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "096397f858a16c": {
+    "post_id": "096397f858a16c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6053a551e2a7bf": {
+    "post_id": "6053a551e2a7bf",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "18f41ef948ba10": {
+    "post_id": "18f41ef948ba10",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e2c414c273ed73": {
+    "post_id": "e2c414c273ed73",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e40e3fb3d81b4c": {
+    "post_id": "e40e3fb3d81b4c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a3172861f93487": {
+    "post_id": "a3172861f93487",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ba49e91875703f": {
+    "post_id": "ba49e91875703f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "027139cb3ed40f": {
+    "post_id": "027139cb3ed40f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cdf66d1d55c8cc": {
+    "post_id": "cdf66d1d55c8cc",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4ebdc007e796eb": {
+    "post_id": "4ebdc007e796eb",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8fb110e9c547ad": {
+    "post_id": "8fb110e9c547ad",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "df5448ff26a14b": {
+    "post_id": "df5448ff26a14b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "15187c9463921c": {
+    "post_id": "15187c9463921c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9b64672432ae2f": {
+    "post_id": "9b64672432ae2f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5021ea360936de": {
+    "post_id": "5021ea360936de",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3d1abbf3dcc105": {
+    "post_id": "3d1abbf3dcc105",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c0f01610216c5c": {
+    "post_id": "c0f01610216c5c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "aafd635ec26a61": {
+    "post_id": "aafd635ec26a61",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7dc6f4e4ab026d": {
+    "post_id": "7dc6f4e4ab026d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ae2c8f3e705ae0": {
+    "post_id": "ae2c8f3e705ae0",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "54ef008b32f0aa": {
+    "post_id": "54ef008b32f0aa",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.6,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "48e3053cd93bd5": {
+    "post_id": "48e3053cd93bd5",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "834f8c7e75c6c1": {
+    "post_id": "834f8c7e75c6c1",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.4,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "4c4fc9f569dd23": {
+    "post_id": "4c4fc9f569dd23",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.9,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "eae588bc3e6542": {
+    "post_id": "eae588bc3e6542",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8d32e8bef0ec4b": {
+    "post_id": "8d32e8bef0ec4b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e7cbbdc32c25aa": {
+    "post_id": "e7cbbdc32c25aa",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "78ffaa2748b633": {
+    "post_id": "78ffaa2748b633",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "58a9a6e3972f0b": {
+    "post_id": "58a9a6e3972f0b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9f04442779acef": {
+    "post_id": "9f04442779acef",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b6a03919048d97": {
+    "post_id": "b6a03919048d97",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "764695f8452254": {
+    "post_id": "764695f8452254",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b8344eda3ba761": {
+    "post_id": "b8344eda3ba761",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8dcfd91f098d62": {
+    "post_id": "8dcfd91f098d62",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "635dd14769a794": {
+    "post_id": "635dd14769a794",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "5b3fb439d385fd": {
+    "post_id": "5b3fb439d385fd",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "ac95cca303f37e": {
+    "post_id": "ac95cca303f37e",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "fc741701927af1": {
+    "post_id": "fc741701927af1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8165c44dbed5e1": {
+    "post_id": "8165c44dbed5e1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e4f07ce6f92f73": {
+    "post_id": "e4f07ce6f92f73",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "856c76b225def7": {
+    "post_id": "856c76b225def7",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cbc5eb715a9055": {
+    "post_id": "cbc5eb715a9055",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "47dff698b02245": {
+    "post_id": "47dff698b02245",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2d71ce8bf1d688": {
+    "post_id": "2d71ce8bf1d688",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "685cdb78ffc59f": {
+    "post_id": "685cdb78ffc59f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "274fdae476cab1": {
+    "post_id": "274fdae476cab1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a1e80a325f156d": {
+    "post_id": "a1e80a325f156d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "15f33bd2af5c59": {
+    "post_id": "15f33bd2af5c59",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8539249e47dbc2": {
+    "post_id": "8539249e47dbc2",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c7bfcf9f2c02a1": {
+    "post_id": "c7bfcf9f2c02a1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9ab650f489007b": {
+    "post_id": "9ab650f489007b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "87e27e742be75f": {
+    "post_id": "87e27e742be75f",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cc6130d8ce04eb": {
+    "post_id": "cc6130d8ce04eb",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f7345dc7196ca1": {
+    "post_id": "f7345dc7196ca1",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0d1c3841fb8216": {
+    "post_id": "0d1c3841fb8216",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "11f8e4b87b7c3c": {
+    "post_id": "11f8e4b87b7c3c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c489b4460cad23": {
+    "post_id": "c489b4460cad23",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f302c7c1143f90": {
+    "post_id": "f302c7c1143f90",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.6,
+    "direction": "bullish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      24.42,
+      24.58
+    ]
+  },
+  "0aaf7d726d5fc4": {
+    "post_id": "0aaf7d726d5fc4",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.5,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "18f62d4535863d": {
+    "post_id": "18f62d4535863d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "9786116860f588": {
+    "post_id": "9786116860f588",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a85487ad558a0e": {
+    "post_id": "a85487ad558a0e",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bbeec30c3b3d3b": {
+    "post_id": "bbeec30c3b3d3b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8072629e6c3c2e": {
+    "post_id": "8072629e6c3c2e",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d4641ebcad0f24": {
+    "post_id": "d4641ebcad0f24",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d5501c9365e2b4": {
+    "post_id": "d5501c9365e2b4",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "415f4cb85b5bbd": {
+    "post_id": "415f4cb85b5bbd",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "8d5e42c5ecce87": {
+    "post_id": "8d5e42c5ecce87",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f8de92d35ebc3b": {
+    "post_id": "f8de92d35ebc3b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2afe5372b33b34": {
+    "post_id": "2afe5372b33b34",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c8fc8a389dc8cf": {
+    "post_id": "c8fc8a389dc8cf",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a3b68e456eecde": {
+    "post_id": "a3b68e456eecde",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "593ffe0f95f0e5": {
+    "post_id": "593ffe0f95f0e5",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "75f9525f90d182": {
+    "post_id": "75f9525f90d182",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f99dcda20d4bb2": {
+    "post_id": "f99dcda20d4bb2",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "02fc8db0677626": {
+    "post_id": "02fc8db0677626",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0e788aa900117a": {
+    "post_id": "0e788aa900117a",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d7aabf6863691c": {
+    "post_id": "d7aabf6863691c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "31c722278dfb73": {
+    "post_id": "31c722278dfb73",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c14540dbdfceef": {
+    "post_id": "c14540dbdfceef",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6b3059f72f7206": {
+    "post_id": "6b3059f72f7206",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "6aea6d7b87345c": {
+    "post_id": "6aea6d7b87345c",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "32ba8fbbf4ec5d": {
+    "post_id": "32ba8fbbf4ec5d",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "77fa153153a95e": {
+    "post_id": "77fa153153a95e",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b7eb8a0670bf6b": {
+    "post_id": "b7eb8a0670bf6b",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "679d189c9fb820": {
+    "post_id": "679d189c9fb820",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3f8e319a44eae8": {
+    "post_id": "3f8e319a44eae8",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3f1daa7ad5f0d2": {
+    "post_id": "3f1daa7ad5f0d2",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "73126a4c71f747": {
+    "post_id": "73126a4c71f747",
+    "is_relevant_financial": false,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "144bf7e0bc8098": {
+    "post_id": "144bf7e0bc8098",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.0,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bfc95ce103a053": {
+    "post_id": "bfc95ce103a053",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.2,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3a1197e170a1d2": {
+    "post_id": "3a1197e170a1d2",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.9,
+    "direction": "bearish",
+    "conviction": 0.8,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      50.0
+    ]
+  },
+  "430f4b869fff06": {
+    "post_id": "430f4b869fff06",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.7,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      40.0
+    ]
+  },
+  "86d900b197dab1": {
+    "post_id": "86d900b197dab1",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.7,
+    "direction": "bearish",
+    "conviction": 0.7,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": [
+      40.0
+    ]
+  },
+  "cc8808d0ef2ae8": {
+    "post_id": "cc8808d0ef2ae8",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.0,
+    "direction": "neutral",
+    "conviction": 0.3,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a6b70f81dfaea4": {
+    "post_id": "a6b70f81dfaea4",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.2,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "40a8292036f118": {
+    "post_id": "40a8292036f118",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.2,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e5c976ef6e7073": {
+    "post_id": "e5c976ef6e7073",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.2,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "08ffef09e2e668": {
+    "post_id": "08ffef09e2e668",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.2,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "bc93ac70c77f20": {
+    "post_id": "bc93ac70c77f20",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c084508607430f": {
+    "post_id": "c084508607430f",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "0abf95ee574490": {
+    "post_id": "0abf95ee574490",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "2bf2495ea95707": {
+    "post_id": "2bf2495ea95707",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.2,
+    "direction": "bullish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d0fe1ac3a7c2d0": {
+    "post_id": "d0fe1ac3a7c2d0",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.1,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d6e10ee3057b44": {
+    "post_id": "d6e10ee3057b44",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.1,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "f67f7667688ba4": {
+    "post_id": "f67f7667688ba4",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.1,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "a793c9aded8824": {
+    "post_id": "a793c9aded8824",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.1,
+    "direction": "neutral",
+    "conviction": 0.2,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "cb750880e9fedf": {
+    "post_id": "cb750880e9fedf",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "01e266710ec8e0": {
+    "post_id": "01e266710ec8e0",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.7,
+    "direction": "bullish",
+    "conviction": 0.8,
+    "stated_position": "long",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "afb20db1c92592": {
+    "post_id": "afb20db1c92592",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "e87578f74afeb2": {
+    "post_id": "e87578f74afeb2",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "c3b83eb855b0b6": {
+    "post_id": "c3b83eb855b0b6",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b8d5a505e97a55": {
+    "post_id": "b8d5a505e97a55",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "3494ec2de5bc41": {
+    "post_id": "3494ec2de5bc41",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.2,
+    "direction": "bearish",
+    "conviction": 0.4,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "7f4c1ad9133edc": {
+    "post_id": "7f4c1ad9133edc",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "640c29a188d4bc": {
+    "post_id": "640c29a188d4bc",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "b5d3e47a8708be": {
+    "post_id": "b5d3e47a8708be",
+    "is_relevant_financial": true,
+    "sentiment_score": -0.4,
+    "direction": "bearish",
+    "conviction": 0.6,
+    "stated_position": "none",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "77ae154079b3ed": {
+    "post_id": "77ae154079b3ed",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  },
+  "d6b787ab25991b": {
+    "post_id": "d6b787ab25991b",
+    "is_relevant_financial": true,
+    "sentiment_score": 0.3,
+    "direction": "bullish",
+    "conviction": 0.5,
+    "stated_position": "watching",
+    "sarcasm_detected": false,
+    "mentioned_price_targets": []
+  }
+}

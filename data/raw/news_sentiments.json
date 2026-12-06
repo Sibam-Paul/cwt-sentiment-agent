@@ -1,0 +1,482 @@
+{
+  "149471b5e755": {
+    "article_id": "149471b5e755",
+    "sentiment_score": -0.6,
+    "catalyst_type": "macro",
+    "summary": "Tencent experienced a 6.9% weekly decline due to broader sector adjustments in Hong Kong tech stocks."
+  },
+  "fc6f63f4029e": {
+    "article_id": "fc6f63f4029e",
+    "sentiment_score": 0.7,
+    "catalyst_type": "analyst",
+    "summary": "UOB Kay Hian maintains a Buy rating and HK$500 target on Tencent, citing AI growth and resilient gaming earnings."
+  },
+  "456f8fb49629": {
+    "article_id": "456f8fb49629",
+    "sentiment_score": 0.8,
+    "catalyst_type": "analyst",
+    "summary": "UBS maintains a Buy rating on Tencent and raises its target price to HK$525 following fresh stock highs."
+  },
+  "d0650c8c4ba2": {
+    "article_id": "d0650c8c4ba2",
+    "sentiment_score": 0.2,
+    "catalyst_type": "analyst",
+    "summary": "JPMorgan maintains an Overweight rating on Tencent while lowering its target price from HK$690 to HK$625."
+  },
+  "2ab87de14ad9": {
+    "article_id": "2ab87de14ad9",
+    "sentiment_score": -0.4,
+    "catalyst_type": "other",
+    "summary": "Tencent's capital expenditures surge 226% as heavy AI investments eat into profitability."
+  },
+  "e358929b9934": {
+    "article_id": "e358929b9934",
+    "sentiment_score": -0.5,
+    "catalyst_type": "other",
+    "summary": "Tencent shares trade at 334.40 HKD following a 16.73% decline over the past month."
+  },
+  "a33f83ac5052": {
+    "article_id": "a33f83ac5052",
+    "sentiment_score": 0.9,
+    "catalyst_type": "earnings",
+    "summary": "Tencent surges 5.32% to a record high after reporting a better-than-expected 64% increase in mid-term earnings."
+  },
+  "6e315cb7ee39": {
+    "article_id": "6e315cb7ee39",
+    "sentiment_score": 0.0,
+    "catalyst_type": "analyst",
+    "summary": "BNP Paribas adjusts price targets for AI stocks while Citi reiterates its buy rating on Luk Fook."
+  },
+  "0b6eab973969": {
+    "article_id": "0b6eab973969",
+    "sentiment_score": -0.3,
+    "catalyst_type": "other",
+    "summary": "Alibaba Group shares closed down 2.84% at 83.750 HKD in the latest trading session."
+  },
+  "1e5f3fd1a6cd": {
+    "article_id": "1e5f3fd1a6cd",
+    "sentiment_score": -0.6,
+    "catalyst_type": "macro",
+    "summary": "Alibaba-W shares dropped 5.9% over the week, underperforming the broader tech sector pullback."
+  },
+  "f33a03a4861c": {
+    "article_id": "f33a03a4861c",
+    "sentiment_score": 0.6,
+    "catalyst_type": "analyst",
+    "summary": "BOCOM International maintains a Buy rating on Alibaba-W with a HK$128 price target following strong AI EBIT."
+  },
+  "2d2c0e4e180c": {
+    "article_id": "2d2c0e4e180c",
+    "sentiment_score": 0.3,
+    "catalyst_type": "analyst",
+    "summary": "JPMorgan maintains an Overweight rating on Alibaba-W while cutting its target price to HK$195."
+  },
+  "48fd7e54fbc0": {
+    "article_id": "48fd7e54fbc0",
+    "sentiment_score": 0.5,
+    "catalyst_type": "analyst",
+    "summary": "BOCOM trims Alibaba-W's target price to HKD128 while noting improving profitability in cloud and AI businesses."
+  },
+  "44ce6f73315a": {
+    "article_id": "44ce6f73315a",
+    "sentiment_score": 0.4,
+    "catalyst_type": "earnings",
+    "summary": "CMBI reports that Alibaba's earnings beat expectations, driven by strong cloud revenue growth."
+  },
+  "3db152aa8df2": {
+    "article_id": "3db152aa8df2",
+    "sentiment_score": -0.5,
+    "catalyst_type": "other",
+    "summary": "Alibaba shares last traded at 83.75 HKD, reflecting a 16.75% decline over the past month."
+  },
+  "e9f79d4bb4dd": {
+    "article_id": "e9f79d4bb4dd",
+    "sentiment_score": 0.6,
+    "catalyst_type": "analyst",
+    "summary": "Jefferies slightly raises Alibaba-W's target price to HK$186, anticipating solid second-quarter performance."
+  },
+  "cbcc0a4bc212": {
+    "article_id": "cbcc0a4bc212",
+    "sentiment_score": 0.7,
+    "catalyst_type": "analyst",
+    "summary": "UBS maintains a Buy rating on Meituan with a price target of HK$126.00."
+  },
+  "04c513d208ff": {
+    "article_id": "04c513d208ff",
+    "sentiment_score": -0.3,
+    "catalyst_type": "other",
+    "summary": "Meituan shares closed down 1.54% at 63.950 HKD in the latest trading session."
+  },
+  "3ac8d96ceb11": {
+    "article_id": "3ac8d96ceb11",
+    "sentiment_score": -0.5,
+    "catalyst_type": "earnings",
+    "summary": "Meituan maintains a Hold rating as its 3Q26 earnings missed expectations despite expected delivery margin improvements."
+  },
+  "3e95a9ba3b07": {
+    "article_id": "3e95a9ba3b07",
+    "sentiment_score": 0.4,
+    "catalyst_type": "analyst",
+    "summary": "StoneX maintains a Buy rating on Meituan while cutting its price target to HK$90 due to tempered profit outlooks."
+  },
+  "7f10a709e109": {
+    "article_id": "7f10a709e109",
+    "sentiment_score": 0.0,
+    "catalyst_type": "analyst",
+    "summary": "Major brokerages share divergent views on Meituan following its recent earnings report."
+  },
+  "639b4571b023": {
+    "article_id": "639b4571b023",
+    "sentiment_score": -0.6,
+    "catalyst_type": "analyst",
+    "summary": "UBS lowers Meituan's target price to HKD 126 and cuts its two-year earnings forecast."
+  },
+  "9df027e641ed": {
+    "article_id": "9df027e641ed",
+    "sentiment_score": 0.8,
+    "catalyst_type": "earnings",
+    "summary": "BOC International maintains a buy rating on Meituan with an 85 HKD target price following strong third-quarter revenue growth."
+  },
+  "af3feb9b61d0": {
+    "article_id": "af3feb9b61d0",
+    "sentiment_score": 0.7,
+    "catalyst_type": "earnings",
+    "summary": "Meituan stock rose up to 3%, extending gains after reporting strong third-quarter earnings and a return to profitability."
+  },
+  "c2dd37b8f74d": {
+    "article_id": "c2dd37b8f74d",
+    "sentiment_score": -0.5,
+    "catalyst_type": "product",
+    "summary": "Xiaomi shares declined after the company hiked smartphone prices due to rising memory costs."
+  },
+  "dbb8ad254810": {
+    "article_id": "dbb8ad254810",
+    "sentiment_score": -0.2,
+    "catalyst_type": "earnings",
+    "summary": "UOB Kay Hian maintains a hold rating on Xiaomi as EV ramp and IoT recovery provide support despite persistent memory headwinds."
+  },
+  "37ddc6ae9264": {
+    "article_id": "37ddc6ae9264",
+    "sentiment_score": -0.5,
+    "catalyst_type": "earnings",
+    "summary": "Xiaomi's profitability was hit by memory prices and AI investments, leading Morningstar to lower its fair value to HKD 31.50."
+  },
+  "ca5b3044645b": {
+    "article_id": "ca5b3044645b",
+    "sentiment_score": -0.1,
+    "catalyst_type": "earnings",
+    "summary": "Brokerages show mixed views on Xiaomi following earnings as memory cost pressures weigh on margins."
+  },
+  "deae97d9b2eb": {
+    "article_id": "deae97d9b2eb",
+    "sentiment_score": -0.8,
+    "catalyst_type": "earnings",
+    "summary": "Xiaomi's third-quarter profit fell 57% as smartphone sales took a hit."
+  },
+  "e48ee6d536cc": {
+    "article_id": "e48ee6d536cc",
+    "sentiment_score": 0.6,
+    "catalyst_type": "product",
+    "summary": "Xiaomi Auto maintained strong momentum with deliveries remaining above 50,000 units in November."
+  },
+  "b705141959ee": {
+    "article_id": "b705141959ee",
+    "sentiment_score": 0.7,
+    "catalyst_type": "analyst",
+    "summary": "Citi maintains a buy rating and HK$33.2 target price on Xiaomi following in-line third-quarter profits."
+  },
+  "2eec534040dd": {
+    "article_id": "2eec534040dd",
+    "sentiment_score": 0.7,
+    "catalyst_type": "analyst",
+    "summary": "Daiwa maintains a buy rating on Xiaomi with a target price of HK$35 following third-quarter results."
+  },
+  "fc8de5085b1f": {
+    "article_id": "fc8de5085b1f",
+    "sentiment_score": -0.6,
+    "catalyst_type": "earnings",
+    "summary": "BYD shares fell 8.14% for the week despite reporting record monthly new energy vehicle sales exceeding 500,000 units."
+  },
+  "75ac6ca1e6bb": {
+    "article_id": "75ac6ca1e6bb",
+    "sentiment_score": 0.7,
+    "catalyst_type": "analyst",
+    "summary": "Citic Securities maintains a buy rating on BYD with a price target of HK$114.00."
+  },
+  "f00391ab7216": {
+    "article_id": "f00391ab7216",
+    "sentiment_score": -0.7,
+    "catalyst_type": "analyst",
+    "summary": "BOC International cut its BYD target price further to HKD 40 and urged selling."
+  },
+  "e898189bf813": {
+    "article_id": "e898189bf813",
+    "sentiment_score": -0.4,
+    "catalyst_type": "analyst",
+    "summary": "BYD's fair value estimates were lowered by analysts following recent target price cuts."
+  },
+  "a75251af6572": {
+    "article_id": "a75251af6572",
+    "sentiment_score": 0.8,
+    "catalyst_type": "analyst",
+    "summary": "Citi set a buy rating and a HK$114 target price for BYD, expecting annual exports to surge."
+  },
+  "83301d57a0a7": {
+    "article_id": "83301d57a0a7",
+    "sentiment_score": -0.4,
+    "catalyst_type": "analyst",
+    "summary": "Analyst models lowered BYD's fair value amid a broader reset in price targets for the Chinese auto sector."
+  },
+  "55ee5b1910e4": {
+    "article_id": "55ee5b1910e4",
+    "sentiment_score": -0.8,
+    "catalyst_type": "regulatory",
+    "summary": "EU safeguard quotas capping Chinese hybrid imports threaten to deepen overseas earnings headwinds for BYD."
+  },
+  "e7f7780e2dd1": {
+    "article_id": "e7f7780e2dd1",
+    "sentiment_score": -0.4,
+    "catalyst_type": "other",
+    "summary": "BYD shares fell 3.59% over the week amid heavy trading volume despite corporate expansion efforts."
+  },
+  "2e37baa95d22": {
+    "article_id": "2e37baa95d22",
+    "sentiment_score": 0.8,
+    "catalyst_type": "analyst",
+    "summary": "Samsung Electronics' shares rebounded above the 200,000-won mark amid rising expectations for shareholder return policies and optimistic analyst target prices."
+  },
+  "af31ea0aad7e": {
+    "article_id": "af31ea0aad7e",
+    "sentiment_score": 0.7,
+    "catalyst_type": "analyst",
+    "summary": "Samsung Electronics traded higher after Mirae Asset Securities maintained its target price alongside strong forecasted semiconductor sales and operating profits."
+  },
+  "9dc0d7438211": {
+    "article_id": "9dc0d7438211",
+    "sentiment_score": 0.75,
+    "catalyst_type": "analyst",
+    "summary": "Samsung Electronics shares reclaimed the 200,000-won threshold during a winning streak as analysts pointed to strong potential for future milestones."
+  },
+  "d950ffe0f175": {
+    "article_id": "d950ffe0f175",
+    "sentiment_score": 0.6,
+    "catalyst_type": "macro",
+    "summary": "A broader pre-market rally in U.S. semiconductor stocks drove gains for major Korean memory chipmakers like Samsung and SK hynix."
+  },
+  "bf723c60281e": {
+    "article_id": "bf723c60281e",
+    "sentiment_score": 0.7,
+    "catalyst_type": "macro",
+    "summary": "Foreign investors heavily loaded up on semiconductor stocks as Samsung and SK hynix surged significantly during the trading session."
+  },
+  "8885b39d1cb0": {
+    "article_id": "8885b39d1cb0",
+    "sentiment_score": 0.7,
+    "catalyst_type": "analyst",
+    "summary": "Samsung Electronics experienced strong foreign net-buying momentum for six consecutive days alongside high brokerage target prices."
+  },
+  "32ee3e3cc48e": {
+    "article_id": "32ee3e3cc48e",
+    "sentiment_score": 0.4,
+    "catalyst_type": "analyst",
+    "summary": "Despite recent monthly drops, analysts argue that memory shortage concerns are real and customers are locking in supplies well in advance."
+  },
+  "1ffc72e1e483": {
+    "article_id": "1ffc72e1e483",
+    "sentiment_score": 0.65,
+    "catalyst_type": "macro",
+    "summary": "Samsung and SK hynix extended their winning streaks for seven straight sessions as concerns over AI investments eased."
+  },
+  "a471a1b7abd7": {
+    "article_id": "a471a1b7abd7",
+    "sentiment_score": 0.6,
+    "catalyst_type": "analyst",
+    "summary": "Mirae Asset Securities maintained a high target price for SK hynix, reflecting continued confidence in the memory chip giant."
+  },
+  "a3a82682fb5b": {
+    "article_id": "a3a82682fb5b",
+    "sentiment_score": 0.5,
+    "catalyst_type": "macro",
+    "summary": "Foreign investors resumed buying top chipmakers despite prior target price cuts by local brokerages, testing the market's rebound strength."
+  },
+  "a29776623582": {
+    "article_id": "a29776623582",
+    "sentiment_score": 0.5,
+    "catalyst_type": "macro",
+    "summary": "SK hynix shares jumped on foreign buying driven by MSCI weight increases and doubled buyback orders, though they remain far below their record peak."
+  },
+  "a60ffe715d6b": {
+    "article_id": "a60ffe715d6b",
+    "sentiment_score": 0.6,
+    "catalyst_type": "analyst",
+    "summary": "Brokerages maintained an active buy opinion on SK hynix with robust valuation targets as trading activity remained lively."
+  },
+  "e705100cc569": {
+    "article_id": "e705100cc569",
+    "sentiment_score": 0.5,
+    "catalyst_type": "macro",
+    "summary": "Top-performing retail traders heavily net-bought SK hynix shares following recent price corrections."
+  },
+  "eb8a5f8b5aa2": {
+    "article_id": "eb8a5f8b5aa2",
+    "sentiment_score": 0.55,
+    "catalyst_type": "analyst",
+    "summary": "An analyst favors SK hynix as memory prices continue to climb upward toward an anticipated 2028 peak cycle."
+  },
+  "917694d408ee": {
+    "article_id": "917694d408ee",
+    "sentiment_score": 0.6,
+    "catalyst_type": "analyst",
+    "summary": "Early AI investors argue that SK hynix is not heading toward the catastrophic collapse currently priced into the broader market."
+  },
+  "0a5f7d437343": {
+    "article_id": "0a5f7d437343",
+    "sentiment_score": 0.3,
+    "catalyst_type": "analyst",
+    "summary": "SK hynix shares have rebounded recently, but wide disparities in brokerage target prices highlight ongoing uncertainties regarding shipment variables and inventory."
+  },
+  "d74d5c9fa081": {
+    "article_id": "d74d5c9fa081",
+    "sentiment_score": 0.65,
+    "catalyst_type": "analyst",
+    "summary": "Daol Investment & Securities issued a new buy report on NAVER with a high target price, pointing to upcoming AI data center revenues."
+  },
+  "ffbbb23cb503": {
+    "article_id": "ffbbb23cb503",
+    "sentiment_score": -0.2,
+    "catalyst_type": "other",
+    "summary": "NAVER experienced a challenging year despite developments in startup investments like MOVIN raising funds for robotics and motion data markets."
+  },
+  "f1954115075d": {
+    "article_id": "f1954115075d",
+    "sentiment_score": 0.6,
+    "catalyst_type": "analyst",
+    "summary": "An AI investment team recommended split-buys for NAVER, citing resilient core platform businesses and upcoming AI factory revenue catalysts."
+  },
+  "6981fec79b57": {
+    "article_id": "6981fec79b57",
+    "sentiment_score": 0.65,
+    "catalyst_type": "analyst",
+    "summary": "Securities analysts expect NAVER's upcoming AI data center revenues next year to act as a key catalyst for share price revaluation."
+  },
+  "dd656d34cbc9": {
+    "article_id": "dd656d34cbc9",
+    "sentiment_score": 0.0,
+    "catalyst_type": "analyst",
+    "summary": "NHN Corp received an investment bank analyst rating update by Investing.com."
+  },
+  "86790e66d3a3": {
+    "article_id": "86790e66d3a3",
+    "sentiment_score": -0.7,
+    "catalyst_type": "analyst",
+    "summary": "Bernstein SocGen Group downgraded NAVER Corp to Underperform with a new price target."
+  },
+  "89df4de0286c": {
+    "article_id": "89df4de0286c",
+    "sentiment_score": 0.2,
+    "catalyst_type": "analyst",
+    "summary": "Naver maintained a buy opinion from brokerages amidst stable fundamental indicators and trading volumes."
+  },
+  "763780c5bda0": {
+    "article_id": "763780c5bda0",
+    "sentiment_score": 0.5,
+    "catalyst_type": "earnings",
+    "summary": "NAVER shares rose 2% following strong third-quarter earnings growth in commerce and financial platforms alongside increased AI investments."
+  },
+  "070457b7de2b": {
+    "article_id": "070457b7de2b",
+    "sentiment_score": 0.6,
+    "catalyst_type": "regulatory",
+    "summary": "Kakao founder Kim Beom-su received a final acquittal on stock manipulation charges, clearing the path for his management return."
+  },
+  "5edabe803877": {
+    "article_id": "5edabe803877",
+    "sentiment_score": 0.1,
+    "catalyst_type": "analyst",
+    "summary": "Kakao received a buy recommendation from analysts despite trading near its 52-week low levels."
+  },
+  "ce279750efff": {
+    "article_id": "ce279750efff",
+    "sentiment_score": 0.2,
+    "catalyst_type": "other",
+    "summary": "Kakao shares closed higher by 1.28% according to financial commission public data updates."
+  },
+  "f34e2791a8fe": {
+    "article_id": "f34e2791a8fe",
+    "sentiment_score": -0.3,
+    "catalyst_type": "regulatory",
+    "summary": "Kakao navigated a turbulent week marked by founder Kim's acquittal and a share buyback alongside a major international arbitration claim from TPG."
+  },
+  "8ec97152b3e8": {
+    "article_id": "8ec97152b3e8",
+    "sentiment_score": 0.4,
+    "catalyst_type": "other",
+    "summary": "Kakao stock rebounded from its weekly low to close 3.64% higher on the back of gradual buying momentum."
+  },
+  "b31a26fc4254": {
+    "article_id": "b31a26fc4254",
+    "sentiment_score": -0.6,
+    "catalyst_type": "product",
+    "summary": "Kakao's planned corporate split faces cold market sentiment and shareholder pushback despite completed treasury share cancellations."
+  },
+  "10e35f98949e": {
+    "article_id": "10e35f98949e",
+    "sentiment_score": -0.3,
+    "catalyst_type": "other",
+    "summary": "Kakao shares fell 2.06% in regular trading sessions with moderate volume."
+  },
+  "dea5df55e7b4": {
+    "article_id": "dea5df55e7b4",
+    "sentiment_score": 0.3,
+    "catalyst_type": "other",
+    "summary": "Kakao successfully completed its 150 billion KRW treasury stock acquisition program."
+  },
+  "a549bd27f498": {
+    "article_id": "a549bd27f498",
+    "sentiment_score": -0.8,
+    "catalyst_type": "macro",
+    "summary": "Hyundai Motor shares plunged 4.11% after reporting an 11.8% drop in US sales for November."
+  },
+  "6593ed272c19": {
+    "article_id": "6593ed272c19",
+    "sentiment_score": 0.0,
+    "catalyst_type": "product",
+    "summary": "Mercedes-Benz's upcoming autonomous driving launch could potentially set a benchmark for Hyundai Motor shares."
+  },
+  "b7d88f81f90c": {
+    "article_id": "b7d88f81f90c",
+    "sentiment_score": 0.5,
+    "catalyst_type": "analyst",
+    "summary": "iM Securities projected earnings improvement for Hyundai Motor supported by domestic recovery and higher US plant utilization."
+  },
+  "dbca897ab602": {
+    "article_id": "dbca897ab602",
+    "sentiment_score": 0.1,
+    "catalyst_type": "analyst",
+    "summary": "Hana Securities noted that Hyundai and Kia's sales slump is already priced in while dividend attractiveness remains high."
+  },
+  "cf9302de32f1": {
+    "article_id": "cf9302de32f1",
+    "sentiment_score": 0.3,
+    "catalyst_type": "analyst",
+    "summary": "iM Securities maintained a high target price for Hyundai Motor dependent on domestic demand rebounds and factory utilization."
+  },
+  "a52f27262822": {
+    "article_id": "a52f27262822",
+    "sentiment_score": -0.2,
+    "catalyst_type": "macro",
+    "summary": "Hyundai's US sales declined in November even as the group chairman vowed to pass EV tax credit savings to consumers."
+  },
+  "c2dec98da280": {
+    "article_id": "c2dec98da280",
+    "sentiment_score": 0.1,
+    "catalyst_type": "other",
+    "summary": "Hyundai Motor stock recorded a modest weekly gain of 0.2% ending early December."
+  },
+  "b0f2fa9bda78": {
+    "article_id": "b0f2fa9bda78",
+    "sentiment_score": -0.1,
+    "catalyst_type": "analyst",
+    "summary": "The average 12-month consensus price target for Hyundai Motor was slightly trimmed by analysts."
+  }
+}
