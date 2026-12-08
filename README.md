@@ -199,8 +199,8 @@ python main.py verify-n1 data/predictions/forecast_2026-12-06.json
 Predictions are locked via git commit prior to the next trading session open and scored programmatically against real HKEX (`16:00 HKT`) and KRX (`15:30 KST`) closing prints using `main.py verify-n1`.
 
 * **Locked Pre-Session Forecast:** `data/predictions/forecast_2026-12-06.json` *(committed pre-market before Mon Dec 7 open)*
-* **Verified Reconciliation File:** `data/predictions/forecast_2026-12-06_verified.csv` *(populated after Mon Dec 7 market close)*
-* **Live Directional Hit Rate:** `Pending Mon Dec 7 Close` | **Mean Absolute % Error:** `Pending Mon Dec 7 Close`
+* **Verified Reconciliation File:** `data/predictions/forecast_2026-12-06_verified.csv` *(verified against `2026-12-08` close)*
+* **Live Directional Hit Rate:** `30.0%` (3/10 hits as of `2026-12-08` close) | **Mean Absolute % Error:** `2.39%`
 
 ---
 

@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-12-08T14:23:15.434004+00:00",
+  "predictions": [
+    {
+      "ticker": "0700.HK",
+      "exchange": "HKEX",
+      "base_price": 334.4,
+      "predicted_return_n1": -0.00142,
+      "predicted_price_n1": 333.92,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "9988.HK",
+      "exchange": "HKEX",
+      "base_price": 83.75,
+      "predicted_return_n1": 1e-05,
+      "predicted_price_n1": 83.75,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "3690.HK",
+      "exchange": "HKEX",
+      "base_price": 63.95,
+      "predicted_return_n1": -0.00088,
+      "predicted_price_n1": 63.89,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "1810.HK",
+      "exchange": "HKEX",
+      "base_price": 24.02,
+      "predicted_return_n1": -0.00317,
+      "predicted_price_n1": 23.94,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "1211.HK",
+      "exchange": "HKEX",
+      "base_price": 54.75,
+      "predicted_return_n1": 0.00175,
+      "predicted_price_n1": 54.85,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "005930.KS",
+      "exchange": "KRX",
+      "base_price": 188800.0,
+      "predicted_return_n1": -0.00646,
+      "predicted_price_n1": 187585.11,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "000660.KS",
+      "exchange": "KRX",
+      "base_price": 1253000.0,
+      "predicted_return_n1": -0.01693,
+      "predicted_price_n1": 1231960.97,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "035420.KS",
+      "exchange": "KRX",
+      "base_price": 162200.0,
+      "predicted_return_n1": -0.00231,
+      "predicted_price_n1": 161825.11,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "035720.KS",
+      "exchange": "KRX",
+      "base_price": 30450.0,
+      "predicted_return_n1": -0.00041,
+      "predicted_price_n1": 30437.52,
+      "agent_position": "FLAT"
+    },
+    {
+      "ticker": "005380.KS",
+      "exchange": "KRX",
+      "base_price": 269500.0,
+      "predicted_return_n1": -0.00044,
+      "predicted_price_n1": 269382.08,
+      "agent_position": "FLAT"
+    }
+  ]
+}
