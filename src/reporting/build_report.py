@@ -53,12 +53,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   var pref = "system";
   try { pref = localStorage.getItem("cwt-theme") || "system"; } catch (e) { pref = "system"; }
   if (["light", "dark", "night", "system"].indexOf(pref) === -1) { pref = "system"; }
-  var resolved = pref;
-  if (pref === "system") {
-    resolved = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  function resolveTheme(pref) {
+    if (pref === "system") { return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+    return pref;
   }
-  document.documentElement.setAttribute("data-theme", resolved);
-  document.documentElement.setAttribute("data-theme-pref", pref);
+  document.documentElement.dataset.theme = resolveTheme(pref);
+  document.documentElement.dataset.themePref = pref;
 })();
 </script>
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
@@ -71,7 +71,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     margin: 0; padding: 0; line-height: 1.45;
     font-size: 15px;
   }
-  :root, [data-theme="light"] {
+  [data-theme="light"] {
     --bg-canvas: #F7F7F5; --bg-surface: #FFFFFF; --bg-subtle: #F0EFEA;
     --border: #E2E1DB; --text-primary: #14161A; --text-muted: #5E6470;
     --accent: #1D4ED8; --bull: #15803D; --bear: #B91C1C; --neutral: #A16207;
@@ -171,9 +171,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
   .leaderboard-table { min-width: 1060px; }
   .data-table { min-width: 680px; }
-  :root { --header-h: 63px; }
   thead th {
-    position: sticky; top: var(--header-h); z-index: 2;
+    position: static;
     background: var(--bg-subtle); color: var(--text-muted);
     font-size: 0.74rem; font-weight: 600; text-align: left;
     padding: 9px 10px; border-bottom: 1px solid var(--border); white-space: nowrap;
@@ -229,11 +228,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   @media (max-width: 1080px) {
     .grid-2 { grid-template-columns: 1fr; }
   }
-  @media (max-width: 1024px) {
-    :root { --header-h: 117px; }
-  }
   @media (max-width: 720px) {
-    :root { --header-h: 0px; }
     /* A wrapped phone header is taller than a third of the viewport. Keep it
        reachable at the top of the page without pinning it over the tables. */
     .site-head { position: static; }
@@ -506,15 +501,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   var currentPref = document.documentElement.getAttribute("data-theme-pref") || "system";
   if (VALID.indexOf(currentPref) === -1) { currentPref = "system"; }
 
-  function resolve(pref) {
-    if (pref === "system") { return media.matches ? "dark" : "light"; }
+  function resolveTheme(pref) {
+    if (pref === "system") { return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
     return pref;
   }
 
-  function rethemeCharts() {
+  function rethemeCharts(resolvedTheme) {
     if (!window.Plotly) { return; }
-    var resolved = resolve(currentPref);
-    var t = CHART_THEMES[resolved] || CHART_THEMES.light;
+    var t = CHART_THEMES[resolvedTheme] || CHART_THEMES.light;
     var nodes = document.querySelectorAll(".js-plotly-plot");
     nodes.forEach(function (gd) {
       if (!gd || !gd.data || !gd.layout) { return; }
@@ -552,15 +546,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   }
 
   function applyTheme(pref, persist) {
-    currentPref = VALID.indexOf(pref) !== -1 ? pref : "system";
-    var resolved = resolve(currentPref);
-    document.documentElement.setAttribute("data-theme", resolved);
-    document.documentElement.setAttribute("data-theme-pref", currentPref);
+    pref = VALID.indexOf(pref) !== -1 ? pref : "system";
+    currentPref = pref;
+    document.documentElement.dataset.theme = resolveTheme(pref);
+    document.documentElement.dataset.themePref = pref;
     if (persist) {
       try { localStorage.setItem(THEME_KEY, currentPref); } catch (e) { /* storage unavailable */ }
     }
     syncThemeButtons();
-    rethemeCharts();
+    rethemeCharts(resolveTheme(pref));
   }
 
   document.querySelectorAll("[data-theme-choice]").forEach(function (btn) {
@@ -608,7 +602,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         try { Plotly.Plots.resize(gd); } catch (e) { /* ignore */ }
       });
     }
-    rethemeCharts();
+    rethemeCharts(resolveTheme(currentPref));
   }
   tabs.forEach(function (tab, idx) {
     tab.addEventListener("click", function () { activateTab(tab, false); });
@@ -629,11 +623,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   syncThemeButtons();
   /* Initial load: charts must match the resolved theme immediately. */
-  rethemeCharts();
+  rethemeCharts(resolveTheme(currentPref));
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", rethemeCharts);
+    document.addEventListener("DOMContentLoaded", function () { rethemeCharts(resolveTheme(currentPref)); });
   }
-  window.addEventListener("load", rethemeCharts);
+  window.addEventListener("load", function () { rethemeCharts(resolveTheme(currentPref)); });
 })();
 </script>
 </body>
